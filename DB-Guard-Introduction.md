@@ -1,1 +1,1 @@
-Welcome to the db-guard wiki!
+[DB-Guard介绍](http://www.zhouhongliang.com/article/4)
